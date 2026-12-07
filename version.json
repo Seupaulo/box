@@ -1,0 +1,6 @@
+{
+    "apkUrl":  "https://github.com/Seupaulo/box/releases/download/v1.0.8/HomeTV-v1.0.8.apk",
+    "versionCode":  10,
+    "versionName":  "1.0.8-brasil",
+    "notes":  "Qualidade da internet (ping/jitter) e sinal Wi-Fi, RAM clicável com limpeza, temperatura da CPU, papel de parede Bing/Picsum, previsão 24h por dia no clima e atalho Depuração Wi-Fi."
+}
