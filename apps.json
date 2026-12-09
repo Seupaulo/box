@@ -1,8 +1,18 @@
-[{
-    "name":  "Home TV",
-    "apkUrl":  "https://github.com/Seupaulo/box/releases/download/v1.0.8/HomeTV-v1.0.8.apk",
-    "versionName":  "1.0.8-brasil",
-    "description":  "Launcher principal otimizada para TV Box",
-    "versionCode":  10,
-    "packageName":  "com.paulo.couchytv"
-}]
+[
+    {
+        "name":  "Home TV",
+        "apkUrl":  "https://github.com/Seupaulo/box/releases/download/v1.0.8/HomeTV-v1.0.8.apk",
+        "versionName":  "1.0.8-brasil",
+        "description":  "Launcher principal otimizada para TV Box",
+        "versionCode":  10,
+        "packageName":  "com.paulo.couchytv"
+    },
+    {
+        "name":  "ADB Wi-Fi",
+        "packageName":  "com.paulo.adbwifitoggle",
+        "versionCode":  1,
+        "versionName":  "1.0.0",
+        "description":  "Atalho rápido para ligar/desligar a Depuração Wi-Fi e ver o IP",
+        "apkUrl":  "https://github.com/Seupaulo/box/releases/download/adb-wifi-v1.0.0/AdbWifi-v1.0.0.apk"
+    }
+]
