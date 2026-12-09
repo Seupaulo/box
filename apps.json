@@ -14,5 +14,13 @@
         "versionName":  "1.0.0",
         "description":  "Atalho rápido para ligar/desligar a Depuração Wi-Fi e ver o IP",
         "apkUrl":  "https://github.com/Seupaulo/box/releases/download/adb-wifi-v1.0.0/AdbWifi-v1.0.0.apk"
+    },
+    {
+        "name":  "Tailscale",
+        "packageName":  "com.tailscale.ipn",
+        "versionCode":  299086440,
+        "versionName":  "1.104.7-tfb3b9b296-g226f029a3",
+        "description":  "VPN Mesh para acesso remoto seguro à TV Box",
+        "apkUrl":  "https://github.com/Seupaulo/box/releases/download/tailscale-v1.104.7-tfb3b9b296-g226f029a3/Tailscale-1.104.7-tfb3b9b296-g226f029a3.apk"
     }
 ]
