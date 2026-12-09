@@ -1,10 +1,10 @@
 [
     {
         "name":  "Home TV",
-        "apkUrl":  "https://github.com/Seupaulo/box/releases/download/v1.0.8/HomeTV-v1.0.8.apk",
-        "versionName":  "1.0.8-brasil",
+        "apkUrl":  "https://github.com/Seupaulo/box/releases/download/v1.0.9/HomeTV-v1.0.9.apk",
+        "versionName":  "1.0.9-brasil",
         "description":  "Launcher principal otimizada para TV Box",
-        "versionCode":  10,
+        "versionCode":  11,
         "packageName":  "com.paulo.couchytv"
     },
     {
